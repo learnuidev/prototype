@@ -1,0 +1,23 @@
+{
+  "projectName": "prototype",
+  "mode": "file-router",
+  "typescript": true,
+  "tailwind": true,
+  "packageManager": "npm",
+  "addOnOptions": {},
+  "git": true,
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "biome",
+    "shadcn",
+    "table",
+    "db",
+    "store",
+    "start",
+    "t3env",
+    "mcp",
+    "tanstack-query",
+    "storybook"
+  ]
+}
